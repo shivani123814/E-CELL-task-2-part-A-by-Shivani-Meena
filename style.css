@@ -1,0 +1,103 @@
+/* dark background */
+body{
+    margin:0;
+    padding:0;
+    font-family: Arial, Helvetica, sans-serif;
+
+    background: linear-gradient(135deg,#0f2027,#203a43,#2c5364);
+
+    height:100vh;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+}
+
+/* card container */
+.container{
+    background:#1e293b;
+    padding:25px;
+    width:350px;
+
+    border-radius:12px;
+
+    box-shadow:0px 10px 30px rgba(0,0,0,0.5);
+
+    color:white;
+}
+
+/* heading */
+h2{
+    text-align:center;
+    margin-bottom:20px;
+}
+
+/* input group */
+.input-group{
+    margin-bottom:15px;
+}
+
+/* label */
+label{
+    font-size:14px;
+    color:#cbd5e1;
+}
+
+/* input and select */
+input, select{
+    width:100%;
+    padding:10px;
+    margin-top:5px;
+
+    background:#0f172a;
+    border:1px solid #334155;
+    color:white;
+
+    border-radius:6px;
+}
+
+/* button */
+button{
+    width:100%;
+    padding:12px;
+
+    margin-top:10px;
+
+    background:linear-gradient(to right,#00c6ff,#0072ff);
+    border:none;
+    color:white;
+
+    border-radius:8px;
+    cursor:pointer;
+
+    font-size:15px;
+}
+
+/* hover effect */
+button:hover{
+    opacity:0.9;
+}
+
+/* result box */
+#resultBox{
+    margin-top:15px;
+    padding:15px;
+
+    background:#020617;
+
+    border-radius:8px;
+
+    text-align:center;
+}
+
+/* result text */
+#result{
+    font-size:18px;
+    font-weight:bold;
+}
+
+/* loading */
+#loading{
+    text-align:center;
+    color:#94a3b8;
+}

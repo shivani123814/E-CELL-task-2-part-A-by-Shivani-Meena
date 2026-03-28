@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Currency Converter</title>
+
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="container">
+
+    <h2>💱 Currency Converter</h2>
+
+    <!-- amount -->
+    <div class="input-group">
+        <label>Amount</label>
+        <input type="number" id="amount" placeholder="Enter amount">
+    </div>
+
+    <!-- from currency -->
+    <div class="input-group">
+        <label>From</label>
+        <select id="fromCurrency">
+            <option value="USD">USD</option>
+            <option value="INR">INR</option>
+            <option value="EUR">EUR</option>
+            <option value="GBP">GBP</option>
+            <option value="JPY">JPY</option>
+        </select>
+    </div>
+
+    <!-- to currency -->
+    <div class="input-group">
+        <label>To</label>
+        <select id="toCurrency">
+            <option value="INR">INR</option>
+            <option value="USD">USD</option>
+            <option value="EUR">EUR</option>
+            <option value="GBP">GBP</option>
+            <option value="JPY">JPY</option>
+        </select>
+    </div>
+
+    <!-- button -->
+    <button onclick="convertCurrency()">
+        Convert Currency
+    </button>
+
+    <!-- loading -->
+    <p id="loading"></p>
+
+    <!-- result -->
+    <div id="resultBox">
+        <p id="result"></p>
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
